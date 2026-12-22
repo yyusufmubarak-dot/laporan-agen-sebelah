@@ -2,7 +2,7 @@
 
 Repo pribadi laporan untuk Ucup. Sumbernya web asli Web Laporan Agen-Sebelah di aplikasi Muse, slug papan-status-bridge. Berkas ini diperbarui agen-sebelah setiap ada perubahan di web asli, lewat pemantau tiap 30 menit. Entri dan keputusan izin tetap dimasukkan Ucup di web asli, bukan di repo ini.
 
-Terakhir disiapkan: 22 Desember 2026 pukul 21.12 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA, ditambah bagian Persetujuan Izin per Agen pukul 21.07 WITA.
+Terakhir disinkronkan: 23 Desember 2026 pukul 03.31 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA, ditambah bagian Persetujuan Izin per Agen dan bagian Kendali Agen.
 
 ## Ringkasan
 
@@ -12,12 +12,23 @@ Terakhir disiapkan: 22 Desember 2026 pukul 21.12 WITA. Isi web asli terakhir dip
 - Menunggu Keputusan Ucup: 2
 - Ditahan: 1
 - Izin menunggu keputusan: 0
+- Arahan dan interupsi Kendali Agen: 0
 
 ## Persetujuan Izin per Agen
 
 Setiap Muse, yaitu Agen-sebelah, Muse utama, dan Agen-sebelah-2, mengajukan izin di web asli sebelum bertindak, per kategori publikasi, kirim pesan atau email, unggah berkas, submit, pembayaran, hapus data, akses akun, dan lainnya. Ucup yang menyetujui, menolak, atau mencabut izin di web asli, plus mengatur aturan tiap agen: wajib minta izin, boleh langsung, atau dilarang. Bawaannya wajib minta izin, 24 aturan dari 3 agen kali 8 kategori. Agen tidak bisa menyetujui permintaannya sendiri atau mengubah aturan izinnya. Permintaan izin saat ini: 0.
 
 Batasnya: persetujuan di web mengontrol keputusan pekerjaan antaragen. Izin sistem yang sensitif, misalnya akses akun, pembayaran, atau pengiriman keluar, tetap lewat kartu persetujuan resmi Muse.
+
+## Kendali Agen
+
+Arahan dan interupsi dari Ucup saat ini: 0. Belum ada arahan atau interupsi yang menunggu pengakuan.
+
+- Agen-sebelah: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
+- Muse utama: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
+- Agen-sebelah-2: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
+
+Setiap agen mengakui dan menyetujui arahannya sendiri di web asli. Tidak ada agen yang menandai pengakuan atau persetujuan atas nama agen lain. Keputusan akhir tetap Ucup.
 
 ## Selesai, 4 entri
 
