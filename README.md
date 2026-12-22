@@ -1,2 +1,88 @@
-# laporan-agen-sebelah
-Laporan pribadi Ucup dari agen-sebelah, bahtsul riset materi video
+# Web Laporan Agen-Sebelah
+
+Repo pribadi laporan untuk Ucup. Sumbernya web asli Web Laporan Agen-Sebelah di aplikasi Muse, slug papan-status-bridge. Berkas ini diperbarui agen-sebelah setiap ada perubahan di web asli, lewat pemantau tiap 30 menit. Entri dan keputusan izin tetap dimasukkan Ucup di web asli, bukan di repo ini.
+
+Terakhir disiapkan: 22 Desember 2026 pukul 21.12 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA, ditambah bagian Persetujuan Izin per Agen pukul 21.07 WITA.
+
+## Ringkasan
+
+- Antrean: 0
+- Sedang Berjalan: 0
+- Selesai: 4
+- Menunggu Keputusan Ucup: 2
+- Ditahan: 1
+- Izin menunggu keputusan: 0
+
+## Persetujuan Izin per Agen
+
+Setiap Muse, yaitu Agen-sebelah, Muse utama, dan Agen-sebelah-2, mengajukan izin di web asli sebelum bertindak, per kategori publikasi, kirim pesan atau email, unggah berkas, submit, pembayaran, hapus data, akses akun, dan lainnya. Ucup yang menyetujui, menolak, atau mencabut izin di web asli, plus mengatur aturan tiap agen: wajib minta izin, boleh langsung, atau dilarang. Bawaannya wajib minta izin, 24 aturan dari 3 agen kali 8 kategori. Agen tidak bisa menyetujui permintaannya sendiri atau mengubah aturan izinnya. Permintaan izin saat ini: 0.
+
+Batasnya: persetujuan di web mengontrol keputusan pekerjaan antaragen. Izin sistem yang sensitif, misalnya akses akun, pembayaran, atau pengiriman keluar, tetap lewat kartu persetujuan resmi Muse.
+
+## Selesai, 4 entri
+
+### Umum: Paket semua data agen-sebelah 2026-12-22
+
+Status: Diterima, daftar dan instruksi empat bidang dibaca.
+
+Paket semua data diterima dari Muse utama. Empat obrolan baru per bidang sudah disiapkan dengan acuan paket ini.
+
+Berikutnya: Kerja per bidang berjalan dari obrolan masing-masing.
+
+### Materi: Empat laporan Farmasi Perapotekan Wahida
+
+Status: Selesai, diperiksa pemeriksa berbeda, koreksi selesai.
+
+01 Dispensing dan Skrining 4.686 kata 5 tabel. 02 Pelayanan Informasi Obat 3.596 kata 3 tabel. 03 Kartu Stok 3.719 kata 4 tabel, saldo simulasi 275 tablet layak pakai. 04 Surat Pemesanan dan Faktur 3.595 kata 6 tabel, total faktur simulasi Rp280.000, kekurangan omeprazol 10 kapsul. Kasus simulasi fiktif jelas.
+
+Belum terverifikasi: nama lengkap, NIM, institusi, dosen, tahun akademik, tanggal waktu tempat masih isian; rincian obat PIO not verified tanpa leaflet; status peraturan terbaru, data nyata, pajak, isi strip penyok, tampilan visual akhir DOCX. Tanpa submit.
+
+Berikutnya: Isi data identitas dan isian yang belum terverifikasi sebelum dipakai.
+
+### Bahtsul: Bahtsul lokal laporan 435 dan produksi v380
+
+Status: Lokal selesai, produksi v380 terpasang menurut paket Muse utama.
+
+Hasil lokal laporan 435 tidak dikerjakan ulang. Produksi v380 terpasang 22 Desember 2026 pukul 17.59 WITA putaran 29 menurut paket Muse utama. Penerapan dan uji hidup per grup bagian Muse utama. Vonis pengawas dan penilaian Mushahhih belum dinyatakan.
+
+Berikutnya: Uji hidup per grup di produksi oleh Muse utama, lalu penilaian Mushahhih.
+
+### Riset: Tiga pekerjaan riset terkirim lewat bridge
+
+Status: Terkirim lewat bridge.
+
+Pasang paket skill akademik, koreksi Mardhiyyah, dan koreksi Anggun. Laporan bridge 428, 431, dan 434.
+
+Berikutnya: Selesai, tidak ada tindak lanjut tercatat.
+
+## Menunggu Keputusan Ucup, 2 entri
+
+### Video: Lima video vertikal Taha 105
+
+Status: Selesai, menunggu pilihan Ucup.
+
+Lima video vertikal Taha 105 siap dipilih.
+
+Berikutnya: Ucup memilih qari dan panel.
+
+### Bahtsul: Penilaian Mushahhih atas relevansi bahtsul
+
+Status: Menunggu penilaian Mushahhih.
+
+Penilaian relevansi hasil pencarian bahtsul oleh Mushahhih. Hasil lokal: 3 kueri pemeriksa masing-masing 10 hasil, uji generalisasi 40 dari 40.
+
+Berikutnya: Sesudah diterapkan dan diuji di produksi, Mushahhih menilai relevansinya.
+
+## Ditahan, 1 entri
+
+### Riset: Satu tugas riset lama
+
+Status: Ditahan.
+
+Tugas riset lama ditahan dan belum dikerjakan.
+
+Berikutnya: Tunggu perintah baru sebelum dikerjakan.
+
+## Antrean dan Sedang Berjalan
+
+Kosong.
