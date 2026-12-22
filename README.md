@@ -2,7 +2,7 @@
 
 Repo pribadi laporan untuk Ucup. Sumbernya web asli Web Laporan Agen-Sebelah di aplikasi Muse, slug papan-status-bridge. Berkas ini diperbarui agen-sebelah setiap ada perubahan di web asli, lewat pemantau tiap 30 menit. Entri dan keputusan izin tetap dimasukkan Ucup di web asli, bukan di repo ini.
 
-Terakhir disinkronkan: 23 Desember 2026 pukul 03.31 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA, ditambah bagian Persetujuan Izin per Agen dan bagian Kendali Agen.
+Terakhir disinkronkan: 23 Desember 2026 pukul 01.05 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA. Bagian Persetujuan Izin per Agen dan Kendali Agen ikut disinkronkan.
 
 ## Ringkasan
 
@@ -12,7 +12,7 @@ Terakhir disinkronkan: 23 Desember 2026 pukul 03.31 WITA. Isi web asli terakhir 
 - Menunggu Keputusan Ucup: 2
 - Ditahan: 1
 - Izin menunggu keputusan: 0
-- Arahan dan interupsi Kendali Agen: 0
+- Arahan dan interupsi Ucup: 0
 
 ## Persetujuan Izin per Agen
 
@@ -22,13 +22,13 @@ Batasnya: persetujuan di web mengontrol keputusan pekerjaan antaragen. Izin sist
 
 ## Kendali Agen
 
-Arahan dan interupsi dari Ucup saat ini: 0. Belum ada arahan atau interupsi yang menunggu pengakuan.
+Ucup bisa mengedit arahan, menginterupsi, dan mengizinkan tiap agen berjalan lagi di web asli. Setiap arahan atau interupsi harus langsung diakui dan disetujui tiap agen atas namanya sendiri. Keputusan akhir tetap Ucup.
 
-- Agen-sebelah: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
-- Muse utama: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
-- Agen-sebelah-2: mode diizinkan, belum ada arahan, belum ada pengakuan tercatat karena belum ada arahan.
-
-Setiap agen mengakui dan menyetujui arahannya sendiri di web asli. Tidak ada agen yang menandai pengakuan atau persetujuan atas nama agen lain. Keputusan akhir tetap Ucup.
+- Jumlah arahan dan interupsi tercatat: 0
+- Agen-sebelah: mode diizinkan, arahan kosong, belum ada pengakuan tercatat karena belum ada arahan atau interupsi yang perlu diakui.
+- Muse utama: mode diizinkan, arahan kosong, belum ada pengakuan tercatat karena belum ada arahan atau interupsi yang perlu diakui.
+- Agen-sebelah-2: mode diizinkan, arahan kosong, belum ada pengakuan tercatat karena belum ada arahan atau interupsi yang perlu diakui.
+- Persetujuan agen lain atas permintaan izin: 0, karena permintaan izin saat ini 0.
 
 ## Selesai, 4 entri
 
