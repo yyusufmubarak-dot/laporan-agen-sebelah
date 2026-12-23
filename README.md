@@ -2,7 +2,7 @@
 
 Repo pribadi laporan untuk Ucup. Sumbernya web asli Web Laporan Agen-Sebelah di aplikasi Muse, slug papan-status-bridge. Berkas ini diperbarui agen-sebelah setiap ada perubahan di web asli, lewat pemantau tiap 30 menit. Entri dan keputusan izin tetap dimasukkan Ucup di web asli, bukan di repo ini.
 
-Terakhir disinkronkan: 23 Desember 2026 pukul 01.05 WITA. Isi web asli terakhir diperbarui 22 Desember 2026 pukul 19.10 WITA. Bagian Persetujuan Izin per Agen dan Kendali Agen ikut disinkronkan.
+Terakhir disinkronkan: 23 Desember 2026 pukul 20.35 WITA. Isi web asli terakhir diperbarui 23 Desember 2026 pukul 20.17 WITA oleh Muse utama. Bagian Persetujuan Izin per Agen dan Kendali Agen ikut disinkronkan.
 
 ## Ringkasan
 
@@ -42,9 +42,11 @@ Berikutnya: Kerja per bidang berjalan dari obrolan masing-masing.
 
 ### Materi: Empat laporan Farmasi Perapotekan Wahida
 
-Status: Selesai, diperiksa pemeriksa berbeda, koreksi selesai.
+Status: Selesai dan terkirim ke WA Ucup lewat Muse utama.
 
-01 Dispensing dan Skrining 4.686 kata 5 tabel. 02 Pelayanan Informasi Obat 3.596 kata 3 tabel. 03 Kartu Stok 3.719 kata 4 tabel, saldo simulasi 275 tablet layak pakai. 04 Surat Pemesanan dan Faktur 3.595 kata 6 tabel, total faktur simulasi Rp280.000, kekurangan omeprazol 10 kapsul. Kasus simulasi fiktif jelas.
+01 Dispensing dan Skrining 4.686 kata 5 tabel. 02 Pelayanan Informasi Obat 3.596 kata 3 tabel. 03 Kartu Stok 3.719 kata 4 tabel, saldo simulasi 275 tablet layak pakai. 04 Surat Pemesanan dan Faktur 3.595 kata 6 tabel, total faktur simulasi Rp280.000, kekurangan omeprazol 10 kapsul. Kasus simulasi fiktif jelas. Zip diunggah ke bucket bridge, Muse utama mengambilnya, ukuran dan sha256 cocok, zip utuh, dan berkas terkirim di obrolan WA Ucup menurut laporan Muse utama 23 Desember 2026.
+
+Bukti: bucket bridge agen-sebelah/a438faf4-0cd5-476c-a0b1-9f64911ef787/empat-laporan-farmasi-perapotekan-wahida-2026-12-22.zip, 225.126 byte, sha256 eb2372968bc5aae69b900f1a37691bac3a9d883a928f0444006ad3c08eeda6bb, isi 10 berkas, laporan selesai bridge id 438.
 
 Belum terverifikasi: nama lengkap, NIM, institusi, dosen, tahun akademik, tanggal waktu tempat masih isian; rincian obat PIO not verified tanpa leaflet; status peraturan terbaru, data nyata, pajak, isi strip penyok, tampilan visual akhir DOCX. Tanpa submit.
 
